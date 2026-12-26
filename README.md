@@ -12,7 +12,7 @@ Projet académique évaluant si des **clients synthétiques** simulés par de pe
 ```text
 .
 ├── configs/                 # Paramètres communs (segments, templates d'e-mails, seeds)
-├── schemas/                 # Contrats de fichiers CSV/Parquet partagés (B1)
+├── schemas/                 # Contrats CSV/Parquet partagés — voir schemas/prediction_schema.md
 ├── data/
 │   ├── raw/                 # Dataset brut Kevin Hillstrom (64 000 lignes)
 │   ├── ground_truth/        # [Student A uniquement] Split 70/30 avec vrais outcomes
@@ -31,6 +31,8 @@ Projet académique évaluant si des **clients synthétiques** simulés par de pe
 ```
 
 ## Points de synchronisation (A ↔ B)
+
+> **Contrat d'interface obligatoire (B1)** : voir [schemas/prediction_schema.md](schemas/prediction_schema.md) pour le schéma standard Parquet/CSV (Option 1 — format Long granulaire), le contrat d'entrée `A1 → B3` et le guide d'évaluation Python pour Student A.
 
 | Étape | Direction | Emplacement | Contenu |
 | :--- | :--- | :--- | :--- |
