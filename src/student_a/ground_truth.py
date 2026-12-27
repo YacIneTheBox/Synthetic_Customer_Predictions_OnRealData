@@ -1,16 +1,16 @@
 """
-STEP 4 and 5 - The real effect of each e-mail (uplift) = the TRUTH TABLE
+GROUND TRUTH - the real effect of each e-mail (uplift) = the TRUTH TABLE
 
 Uplift = average WITH the e-mail - average with NO e-mail
 Example: men's e-mail -> $1.42 spent, no e-mail -> $0.65 spent  =>  uplift = +$0.77
 
-Step 5 (bootstrap): we re-draw the customers many times at random and recompute
+Bootstrap: we re-draw the customers many times at random and recompute
 the uplift. If 95% of the results are above 0, the effect is REAL, not luck.
 """
 import numpy as np
 import pandas as pd
 from src.student_a.load_data import load_data
-from src.student_a.segments import add_segments
+from src.student_a.customer_segments import add_segments
 
 
 def uplift(group, email_name, answer="spend"):

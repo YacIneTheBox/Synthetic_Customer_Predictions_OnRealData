@@ -1,5 +1,5 @@
 """
-STEP 2 - The A/B test result for all customers
+A/B TEST RESULT - for all customers
 
 For each e-mail group: % who visited, % who bought, average $ spent.
 """

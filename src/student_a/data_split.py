@@ -1,5 +1,5 @@
 """
-STEP 6 - Split the customers 70% / 30% and export the customer profiles
+DATA SPLIT - 70% train / 30% test, and export the customer profiles
 
   70% (train) -> later, to train the classic marketing model (uplift model)
   30% (test)  -> the final exam for the AI and the models
@@ -21,7 +21,9 @@ def split_data(df):
 
 
 if __name__ == "__main__":
-    df = load_data()
+    from src.student_a.clean_data import clean_data
+    from src.student_a.customer_segments import add_segments
+    df = add_segments(clean_data(load_data()))
     train, test = split_data(df)
     print("Train:", len(train), "customers")
     print("Test :", len(test), "customers")

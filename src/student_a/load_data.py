@@ -1,5 +1,5 @@
 """
-STEP 1 - Load the data
+LOAD THE DATA
 
 Real data from Kevin Hillstrom (2008), MineThatData E-Mail Analytics Challenge.
 Source page : https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html
@@ -24,7 +24,6 @@ from src.shared.paths import RAW_DATA          # data/raw/Kevin_Hillstrom_....cs
 def load_data():
     df = pd.read_csv(RAW_DATA)
     df = df.rename(columns={"segment": "email"})      # "segment" = which e-mail they got
-    df["zip_code"] = df["zip_code"].replace("Surburban", "Suburban")   # fix typo in original file
     df["customer_id"] = range(1, len(df) + 1)         # an ID for each customer
     return df
 
