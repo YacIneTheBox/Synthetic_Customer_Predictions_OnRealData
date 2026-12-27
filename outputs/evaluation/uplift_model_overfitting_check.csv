@@ -1,0 +1,7 @@
+model,auc_train,auc_test,gap,overfitting
+mens_email -> visit,0.632,0.616,0.017,no
+mens_email -> buy,0.646,0.629,0.017,no
+womens_email -> visit,0.636,0.634,0.003,no
+womens_email -> buy,0.677,0.606,0.07,slight
+no_email -> visit,0.673,0.629,0.045,no
+no_email -> buy,0.741,0.606,0.135,YES

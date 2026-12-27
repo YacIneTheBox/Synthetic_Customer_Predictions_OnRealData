@@ -1,5 +1,5 @@
 """
-STEP 3 - Make customer groups (segments)
+CUSTOMER SEGMENTS - make groups of similar customers
 
 Marketing logic (RFM):
   bought         -> WHAT they bought last year (men's, women's, both)
