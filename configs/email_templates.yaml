@@ -1,0 +1,49 @@
+# Fixed promotional e-mail templates for the MineThatData / Hillstrom A/B test.
+# Mens E-Mail and Womens E-Mail MUST stay strictly symmetric inside each version.
+versions:
+  v1:
+    "No E-Mail":
+      subject: null
+      body: >-
+        No promotional e-mail was sent to you during this two-week period.
+        Any website visit or purchase would happen spontaneously on your own.
+    "Mens E-Mail":
+      subject: "Discover This Season's New Men's Collection"
+      body: >-
+        Hello, we noticed you have shopped with us over the past year and
+        wanted to share our newest men's apparel and accessories. Browse our
+        latest arrivals online or place an order by phone anytime over the
+        next two weeks. As a valued customer, enjoy free standard shipping on
+        orders placed during this period. Visit our website or call us today
+        to explore the men's collection.
+    "Womens E-Mail":
+      subject: "Discover This Season's New Women's Collection"
+      body: >-
+        Hello, we noticed you have shopped with us over the past year and
+        wanted to share our newest women's apparel and accessories. Browse our
+        latest arrivals online or place an order by phone anytime over the
+        next two weeks. As a valued customer, enjoy free standard shipping on
+        orders placed during this period. Visit our website or call us today
+        to explore the women's collection.
+  v2:
+    "No E-Mail":
+      subject: null
+      body: >-
+        No promotional e-mail was sent to you during this two-week period.
+        Any website visit or purchase would happen spontaneously on your own.
+    "Mens E-Mail":
+      subject: "Limited Time: 20% Off Our New Men's Collection"
+      body: >-
+        Don't miss out! For the next two weeks only, save 20% on our entire
+        new men's apparel and accessories line. Shop online or call our phone
+        line right now before popular styles sell out. This exclusive offer
+        ends in 14 days, so visit our store today and upgrade your men's
+        wardrobe.
+    "Womens E-Mail":
+      subject: "Limited Time: 20% Off Our New Women's Collection"
+      body: >-
+        Don't miss out! For the next two weeks only, save 20% on our entire
+        new women's apparel and accessories line. Shop online or call our phone
+        line right now before popular styles sell out. This exclusive offer
+        ends in 14 days, so visit our store today and upgrade your women's
+        wardrobe.

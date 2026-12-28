@@ -1,0 +1,30 @@
+defaults:
+  temperature: 0.7
+  max_tokens: 128
+  max_retries: 2
+
+backends:
+  local_ollama:
+    base_url: "http://127.0.0.1:11434/v1"
+    api_key: "ollama"
+    max_concurrency: 4
+    timeout_s: 60.0
+  colab_vllm:
+    base_url: "http://127.0.0.1:8000/v1"
+    api_key: "vllm"
+    max_concurrency: 64
+    timeout_s: 60.0
+
+models:
+  qwen2.5-3b:
+    model_name: "qwen2.5-3b"
+    model_size_b: 3.0
+    provider_ids:
+      local_ollama: "qwen2.5:3b-instruct"
+      colab_vllm: "Qwen/Qwen2.5-3B-Instruct"
+  qwen2.5-7b:
+    model_name: "qwen2.5-7b"
+    model_size_b: 7.0
+    provider_ids:
+      local_ollama: "qwen2.5:7b-instruct"
+      colab_vllm: "Qwen/Qwen2.5-7B-Instruct"
