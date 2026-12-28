@@ -21,6 +21,7 @@ TEST_PROFILES = TEST_PROFILES_DIR / "Customer_Profiles_Test_Set_No_Outcomes.csv"
 PREDICTIONS_DIR = ROOT / "outputs" / "predictions"
 EVALUATION_DIR = ROOT / "outputs" / "evaluation"
 XAI_DIR = ROOT / "outputs" / "xai"
+TRACES_DIR = ROOT / "outputs" / "traces"
 
 # --- Configs & Schemas ---
 CONFIGS_DIR = ROOT / "configs"

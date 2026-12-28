@@ -71,14 +71,21 @@ def to_student_a_predictions(df: pd.DataFrame, use_probs: bool = False) -> pd.Da
         )
 
     df_ok = df[df["parse_ok"].astype(bool)].copy()
-    visit_col = "pred_visit_prob" if use_probs else "pred_visit"
-    buy_col = "pred_conversion_prob" if use_probs else "pred_conversion"
-
-    if visit_col not in df_ok.columns or buy_col not in df_ok.columns:
-        raise ValueError(f"Columns {visit_col!r} and {buy_col!r} are required when use_probs={use_probs}.")
-
-    df_ok[visit_col] = pd.to_numeric(df_ok[visit_col], errors="raise")
-    df_ok[buy_col] = pd.to_numeric(df_ok[buy_col], errors="raise")
+    if use_probs:
+        for prob_col, bin_col in [
+            ("pred_visit_prob", "pred_visit"),
+            ("pred_conversion_prob", "pred_conversion"),
+        ]:
+            if prob_col not in df_ok.columns:
+                raise ValueError(f"Column {prob_col!r} is required when use_probs=True.")
+            df_ok[f"_{prob_col}_eff"] = pd.to_numeric(df_ok[prob_col], errors="coerce").fillna(
+                pd.to_numeric(df_ok[bin_col], errors="raise")
+            )
+        visit_col, buy_col = "_pred_visit_prob_eff", "_pred_conversion_prob_eff"
+    else:
+        visit_col, buy_col = "pred_visit", "pred_conversion"
+        df_ok[visit_col] = pd.to_numeric(df_ok[visit_col], errors="raise")
+        df_ok[buy_col] = pd.to_numeric(df_ok[buy_col], errors="raise")
 
     agg = (
         df_ok.groupby(["customer_id", "treatment"], as_index=False)

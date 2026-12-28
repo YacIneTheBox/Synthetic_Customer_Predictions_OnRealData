@@ -225,5 +225,12 @@ __marimo__/
 # Local project documentation
 Docu/
 
+# Generated simulation traces and persona caches
+outputs/traces/**/*.html
+outputs/traces/**/*.json
+outputs/traces/**/*.jsonl
+outputs/traces/**/*.csv
+outputs/traces/**/*.parquet
+
 # Real answers (ground truth) - must not be seen by the AI simulation
 data/ground_truth/*.csv
