@@ -1,0 +1,3 @@
+model_name,n_customers,spearman_r,top1_xai,top1_uplift_model,top1_match,top3_overlap
+qwen2.5-3b,30,0.3714285714285715,newbie,category,False,2
+qwen2.5-7b,30,-0.550782483869826,recency,category,False,1
